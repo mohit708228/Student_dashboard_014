@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Performance Dashboard</h1>
+
+<p>This dashboard helps in analyzing student performance.</p>
+
+<input type="text" id="search" placeholder="Search student by name" onkeyup="searchStudent()">
+
+<h2>All Students</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Marks</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="studentList"></tbody>
+</table>
+
+<h2>Study Group</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Marks</th>
+        </tr>
+    </thead>
+    <tbody id="groupList"></tbody>
+</table>
+
+<p><b>Total Students:</b> <span id="total">0</span></p>
+<p><b>Average Marks:</b> <span id="average">0</span></p>
+
+<script src="script.js"></script>
+</body>
+</html>
